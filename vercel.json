@@ -1,0 +1,15 @@
+{
+  "functions": {
+    "app/**": {
+      "maxDuration": 15
+    },
+    "pages/api/**": {
+      "maxDuration": 15
+    }
+  },
+  "build": {
+    "env": {
+      "NEXT_PRIVATE_STANDALONE": "true"
+    }
+  }
+}
